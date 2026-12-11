@@ -12,7 +12,7 @@
 
 ```text
 NAME      gelobizzy
-CLASS     Full-stack developer · Student
+CLASS     Full-stack Vibe developer · Student
 MAIN QUEST  AWXCEND — a free fitness game where your workouts level you up
 SKILLS    React · Supabase · Android (Capacitor) · Computer vision · AI
 STATUS    Shipping updates every week
