@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./banner.svg" width="100%" alt="AWXCEND" />
+  <img src="./awxcend-banner-v2.svg" width="100%" alt="AWXCEND" />
 </p>
 
 <p align="center">
