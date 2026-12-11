@@ -42,12 +42,12 @@ STATUS    Shipping updates every week
 ### `// STATS`
 
 <p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=staanagelorenz-cyber&show_icons=true&count_private=true&include_all_commits=true&hide_border=true&bg_color=0b1020&title_color=a78bfa&icon_color=60a5fa&text_color=e5e7eb" alt="GitHub stats" />
+  <img height="165" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=staanagelorenz-cyber&theme=tokyonight" alt="GitHub stats" />
   <img height="165" src="https://streak-stats.demolab.com?user=staanagelorenz-cyber&hide_border=true&background=0B1020&ring=A78BFA&fire=FBBF24&currStreakLabel=A78BFA&sideLabels=E5E7EB&dates=9CA3AF&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="Contribution streak" />
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=staanagelorenz-cyber&bg_color=0b1020&color=a78bfa&line=60a5fa&point=fbbf24&area=true&area_color=a78bfa&hide_border=true" alt="Contribution graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=staanagelorenz-cyber&theme=tokyonight" alt="Contribution graph" />
 </p>
 
 <p align="center">
