@@ -1,5 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=200&color=0:0b1020,55:3b2a7a,100:a78bfa&text=gelobizzy&fontColor=ffffff&fontSize=60&fontAlignY=38&desc=AWXCEND&descAlignY=60&descSize=18&animation=fadeIn" alt="gelobizzy banner" />
+  <img src="./banner.svg" width="100%" alt="AWXCEND" />
+</p>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=staanagelorenz-cyber&label=PROFILE%20VIEWS&color=a78bfa&style=for-the-badge" alt="Profile views" />
 </p>
 
 <p align="center">
